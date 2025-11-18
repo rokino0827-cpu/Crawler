@@ -295,3 +295,5 @@ scripts/
 *.db
 *.rdb
 *.ldb
+
+.spec-workflow/
